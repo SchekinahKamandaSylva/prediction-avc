@@ -18,6 +18,10 @@ Construire un prototype reproductible qui classe des profils selon leur associat
 3. Rapporter le rappel, la précision et la courbe précision-rappel.
 4. Étudier la faisabilité d’un modèle de premier AVC à cinq ans à partir d’une cohorte longitudinale, puis l’évaluer sur une cohorte indépendante.
 
+## Données pour le prototype
+
+Télécharge le [Stroke Prediction Dataset sur Kaggle](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset), puis place `healthcare-dataset-stroke-data.csv` dans le dossier local `data/`. Les conditions de redistribution du fichier ne sont pas établies.
+
 ## Sources
 
 - [Stroke Prediction Dataset sur Kaggle](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset)

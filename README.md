@@ -1,10 +1,15 @@
 # Prédiction des AVC
 
-Projet de **Sylvain Kamanda** pour concevoir et évaluer un modèle statistique sur les accidents vasculaires cérébraux (AVC), avec R.
+Projet de **Sylvain Kamanda** pour concevoir et évaluer un modèle statistique sur les accidents vasculaires cérébraux (AVC), avec Python.
 
 ## Premier objectif
 
 Construire un prototype reproductible qui classe des profils selon leur association avec un antécédent d’AVC. Le jeu de données envisagé pour cette étape indique si un AVC a déjà eu lieu. Il ne contient pas de suivi réel permettant d’estimer un risque futur à cinq ans.
+
+## Outils
+
+- **pandas** pour charger et explorer les données.
+- **scikit-learn** pour prétraiter les données, entraîner le modèle et mesurer ses performances.
 
 ## Plan de travail
 

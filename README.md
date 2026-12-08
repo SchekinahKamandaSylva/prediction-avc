@@ -4,7 +4,7 @@ Projet de **Sylvain Kamanda** pour concevoir et évaluer un modèle statistique 
 
 ## Premier objectif
 
-Construire un prototype reproductible qui classe des profils selon leur association avec un antécédent d’AVC. Le jeu de données envisagé pour cette étape indique si un AVC a déjà eu lieu. Il ne contient pas de suivi réel permettant d’estimer un risque futur à cinq ans.
+Construire un prototype reproductible qui classe des profils selon leur association avec un antécédent d’AVC. Le jeu de données utilisé pour cette étape indique si un AVC a déjà eu lieu. Il ne contient pas de suivi réel permettant d’estimer un risque futur à cinq ans.
 
 ## Outils
 
@@ -20,7 +20,7 @@ Construire un prototype reproductible qui classe des profils selon leur associat
 
 ## Données pour le prototype
 
-Télécharge le [Stroke Prediction Dataset sur Kaggle](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset), puis place `healthcare-dataset-stroke-data.csv` dans le dossier local `data/`. Les conditions de redistribution du fichier ne sont pas établies.
+Le [CSV brut](data/healthcare-dataset-stroke-data.csv) est disponible dans le dossier `data/`. Il contient 5 110 observations et 12 colonnes, dont la variable cible `stroke`. Au total, 249 personnes (4,87 %) ont un antécédent d’AVC.
 
 ## Sources
 

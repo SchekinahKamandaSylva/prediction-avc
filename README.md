@@ -13,10 +13,19 @@ Construire un prototype reproductible qui classe des profils selon leur associat
 
 ## Plan de travail
 
-1. Examiner les données et documenter les valeurs manquantes.
-2. Entraîner une régression logistique de référence et l’évaluer sur un jeu de test réservé.
-3. Rapporter le rappel, la précision et la courbe précision-rappel.
-4. Étudier la faisabilité d’un modèle de premier AVC à cinq ans à partir d’une cohorte longitudinale, puis l’évaluer sur une cohorte indépendante.
+1. **Explorer les données avec pandas.** Charger le CSV brut, vérifier les valeurs manquantes par colonne, distinguer les statuts tabagiques `Unknown` et afficher la répartition des antécédents d’AVC. Examiner ensuite les associations avec l’âge, l’hypertension, la glycémie, l’IMC et le tabagisme.
+2. **Préparer les données.** Séparer les jeux d’entraînement et de test en conservant la proportion de cas d’AVC. Ajuster l’imputation et l’encodage uniquement sur les données d’entraînement.
+3. **Entraîner un premier modèle avec scikit-learn.** Construire une régression logistique de référence, puis envisager une comparaison avec une forêt aléatoire.
+4. **Évaluer le modèle.** Sur le jeu de test réservé, compter les cas repérés, les cas manqués et les fausses alertes. Rapporter le rappel, la précision et la courbe précision-rappel.
+5. **Documenter le prototype.** Publier le code, les graphiques et les résultats sur GitHub pour permettre aux volontaires de reproduire l’analyse et de contribuer.
+
+### Avancement
+
+Le premier notebook a été créé et exécuté localement. Il confirme que 201 valeurs d’IMC sont manquantes et que 1 544 statuts tabagiques sont déclarés `Unknown`. Il présente aussi la répartition de la variable cible dans un tableau et un graphique.
+
+### Suite envisagée
+
+Pour estimer le risque d’un premier AVC à cinq ans, il faudra des caractéristiques mesurées avant l’événement, un suivi réel et une cohorte indépendante pour évaluer le modèle.
 
 ## Données pour le prototype
 
